@@ -49,7 +49,7 @@ u:(do other stuff) sending output 2 $out2=1
 u:(do nothing) stapp $out2=0
 ----
 
-=== Qichat from http://doc.aldebaran.com/2-4/naoqi/interaction/dialog/aldialog_syntax_cheat_sheet.html?highlight=qichat[AsciiDoc]
+=== From http://doc.aldebaran.com/2-4/naoqi/interaction/dialog/aldialog_syntax_cheat_sheet.html?highlight=qichat[QiChat Cheat Sheet]
 
 * u is a xxx
 * $out1 is the output 1 of the Dialog block
