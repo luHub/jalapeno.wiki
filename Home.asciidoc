@@ -10,6 +10,7 @@ The following document contains examples of simple tasks that Pepper Robot could
 
 
 Dialog Block:
+-------------
 
                          +----------------+ Outputs should be configured
                          |                  on the ".top" file associated
@@ -33,15 +34,16 @@ Dialog Block:
        +------------------------------+ To associate a dialog to a "Dialog Box"
                                         Click on the box, under "edit
                                         box" and select the Topic.
-++ GUSTATBO ++
-++++++
+
+Example of an .top file
++++++++++++++++++++++++++++++++++++++++++++++++
 topic: ~Hello()
 language: enu
 #Example 2: More Complex Rules
 u:(do stuff) sending output 1 $out1=1
 u:(do other stuff) sending output 2 $out2=1
 u:(do nothing) stapp $out2=0
-++
++++++++++++++++++++++++++++++++++++++++++++++++
 
 
 
