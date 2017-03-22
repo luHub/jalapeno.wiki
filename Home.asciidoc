@@ -44,6 +44,6 @@ u:(do stuff) sending output 1 $out1=1
 u:(do other stuff) sending output 2 $out2=1
 u:(do nothing) stapp $out2=0
 
-+hohio+
++hohio+ +456+
 
 
