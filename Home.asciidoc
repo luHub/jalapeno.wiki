@@ -37,12 +37,12 @@ Dialog Block:
 
 Example of an .top file
 +++++++++++++++++++++++++++++++++++++++++++++++
-++topic: ~Hello()++
-++language: enu++
-++#Example 2: More Complex Rules++
-++u:(do stuff) sending output 1 $out1=1++
-++u:(do other stuff) sending output 2 $out2=1++
-++u:(do nothing) stapp $out2=0++
+++++ topic: ~Hello() ++++
+++++ language: enu ++++
+++++ #Example 2: More Complex Rules++
+++++ u:(do stuff) sending output 1 $out1=1++
+++++ u:(do other stuff) sending output 2 $out2=1++
+++++ u:(do nothing) stapp $out2=0++
 +++++++++++++++++++++++++++++++++++++++++++++++
 
 
