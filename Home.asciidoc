@@ -37,7 +37,7 @@ Dialog Block:
 
 
 
-=== Example of an .top file
+=== Example of a .top file
 
 [source,phyton]
 ----
@@ -48,3 +48,9 @@ u:(do stuff) sending output 1 $out1=1
 u:(do other stuff) sending output 2 $out2=1
 u:(do nothing) stapp $out2=0
 ----
+
+=== Qichat from http://doc.aldebaran.com/2-4/naoqi/interaction/dialog/aldialog_syntax_cheat_sheet.html?highlight=qichat[AsciiDoc]
+
+* u is a xxx
+* $out1 is the output 1 of the Dialog block
+* $out2 is the output 2 of the Dialog block
