@@ -10,6 +10,7 @@ The following document contains examples of simple tasks that Pepper Robot could
 
 
 Dialog Block:
+
                          +----------------+ Outputs should be configured
                          |                  on the ".top" file associated
                          v                  with the block.
@@ -32,6 +33,7 @@ Dialog Block:
        +------------------------------+ To associate a dialog to a "Dialog Box"
                                         Click on the box, under "edit
                                         box" and select the Topic.
+
 
 
 topic: ~Hello()
