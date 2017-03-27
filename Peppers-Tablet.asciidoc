@@ -2,7 +2,7 @@
 
 ### Using Peppers Tablet http://doc.aldebaran.com/2-5/getting_started/creating_applications/using_peppers_tablet.html?highlight=tablet[Peppers Tablet Tutorial]
 
-Pepper tablet can display client web pages (JavaScript and Html) web pages from itself. The following steps are required to display a web page using pepper. 
+Pepper tablet can display client web pages (JavaScript and Html) web pages from itself. The following steps are required to display a web page using pepper. According to tutorial "All content shown on the tablet must be hosted on the robot."
 
 * Create under the application folders a folder called Html 
 * Place the web page you want to show under that folder (Html code and Js) 
