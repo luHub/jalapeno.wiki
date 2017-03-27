@@ -7,8 +7,8 @@ Pepper tablet can display client web pages (JavaScript and Html) web pages from 
 * Create under the application folders a folder called Html 
 * Place the web page you want to show under that folder (Html code and Js) 
 
-##Choreograph Programming Blocks
+## Choreograph Programming Blocks
 
-##Touch commands
+## Touch commands
 
-##Interaction with JavaScript
+## Interaction with JavaScript
