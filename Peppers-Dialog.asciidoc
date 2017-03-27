@@ -15,7 +15,7 @@ Dialog Block:
                          +----------------+ Outputs should be configured
                          |                  on the ".top" file associated
                          v                  with the block.
-+---------------------+                     $out1=1 will acti^ate a signal from out1
++---------------------+                     $out1=1 will activate a signal from out1
 |                     +-----+
 |                     |out1 |
 |                     +-----+
