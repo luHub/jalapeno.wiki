@@ -2,7 +2,7 @@
 
 Inside a phyton module is possible to use self.logging()
 
-+class MyClass(GeneratedClass):
++ class MyClass(GeneratedClass):
     def __init__(self):
         GeneratedClass.__init__(self)
 
