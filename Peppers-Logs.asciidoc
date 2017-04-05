@@ -3,7 +3,11 @@
 Inside a phyton module is possible to use self.logging()
 
 
-++class MyClass(GeneratedClass):
+[[app-listing]]
+[source,pyton]
+.app.rb
+----
+class MyClass(GeneratedClass):
     def __init__(self):
         GeneratedClass.__init__(self)
 
@@ -24,3 +28,5 @@ Inside a phyton module is possible to use self.logging()
     def onInput_onStop(self):
         self.onUnload() #it is recommended to reuse the clean-up as the box is stopped
         self.onStopped() #activate the output of the box
+----
+
