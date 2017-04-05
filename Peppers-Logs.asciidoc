@@ -20,7 +20,14 @@ class MyClass(GeneratedClass):
         pass
 
     def onInput_onStart(self):
-        self.logger.info("my log message")
+        message = "Start time: "+datetime.now().strftime('%Y-%m-%d %H:%M:%S') 
+        self.logger.info(message)
+        log_file_path = self.behaviorAbsolutePath().replace(self.behaviorRelativePath(), "logs\log.csv")
+        self.logger.info("Saving to: "+log_file_path)
+        fo = open(log_file_path, "wb")
+        self.logger.info("file name "+fo.name)
+        fo.write(message+"\n")
+        fo.close()
         self.onStopped() #activate the output of the box
         pass
 
