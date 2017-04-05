@@ -5,7 +5,7 @@ Inside a phyton module is possible to use self.logging()
 
 [[app-listing]]
 [source,pyton]
-.app.rb
+python Script
 ----
 class MyClass(GeneratedClass):
     def __init__(self):
