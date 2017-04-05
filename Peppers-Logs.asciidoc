@@ -2,7 +2,7 @@
 
 Inside a phyton module is possible to use self.logging()
 
-+ 
++++ 
 class MyClass(GeneratedClass):
     def __init__(self):
         GeneratedClass.__init__(self)
@@ -24,4 +24,4 @@ class MyClass(GeneratedClass):
     def onInput_onStop(self):
         self.onUnload() #it is recommended to reuse the clean-up as the box is stopped
         self.onStopped() #activate the output of the box
-+
++++
