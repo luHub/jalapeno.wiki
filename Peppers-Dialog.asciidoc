@@ -5,8 +5,7 @@
 #Read me: 
 The following document contains examples of simple tasks that Pepper Robot could achieve with the intention to ease developers learning curve so they can focus on the Ontology related solution, prototype and test it.
 
-### Note: Always is better to read documentation check 
-[http://doc.aldebaran.com/2-4/getting_started/helloworld_choregraphe_dialog.html#helloworld-choregraphe-dialog]
+### Note: Always is better to read documentation[http://doc.aldebaran.com/2-4/getting_started/helloworld_choregraphe_dialog.html#helloworld-choregraphe-dialog]
 
 
 Dialog Block:
